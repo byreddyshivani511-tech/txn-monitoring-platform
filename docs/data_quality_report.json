@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "has_rows": true,
+    "no_null_amount": true,
+    "no_negative_amount": true,
+    "valid_types": true,
+    "fraud_only_transfer_cashout": true,
+    "step_in_range": true
+  },
+  "origin_balance_mismatch_rate": 0.8982976881752839
+}
