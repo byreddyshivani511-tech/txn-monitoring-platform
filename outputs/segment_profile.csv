@@ -1,0 +1,4 @@
+segment,accounts,avg_txn_count,avg_total_received,avg_txn_amount,share_transfer,accounts_with_fraud,fraud_account_rate_pct
+0,133304,18.87,5053610.14,252683.78,0.13,2315,1.737
+1,191362,5.47,808469.64,148847.22,0.04,1211,0.633
+2,57938,6.63,4010661.27,550792.2,0.32,1221,2.107
