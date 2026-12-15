@@ -1,0 +1,18 @@
+{
+  "evaluated_on": "sample (fraud rate is inflated here)",
+  "pr_auc": 1.0,
+  "precision_at_0.5": 1.0,
+  "recall_at_0.5": 1.0,
+  "fraud_caught_in_top_1pct": 0.0225,
+  "feature_importances": {
+    "err_orig": 0.4101,
+    "orig_old": 0.2426,
+    "orig_new": 0.1153,
+    "dest_new": 0.0757,
+    "err_dest": 0.0483,
+    "amount": 0.0451,
+    "dest_old": 0.0301,
+    "hour_of_day": 0.025,
+    "type_cash_out": 0.0078
+  }
+}

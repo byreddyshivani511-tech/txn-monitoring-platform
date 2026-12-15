@@ -1,0 +1,9 @@
+{
+  "evaluated_on": "full data, later 30% of time, real fraud rate",
+  "model_pr_auc": 1.0,
+  "model_precision": 0.9978,
+  "model_recall": 0.9996,
+  "fraud_caught_in_top_1pct_reviewed": 1.0,
+  "rule_precision": 0.0123,
+  "rule_recall": 0.9724
+}
