@@ -1,0 +1,8 @@
+{
+  "evaluated_on": "full data, later 30% of time",
+  "reviewed_transactions_top_1pct": 8185,
+  "fraud_caught_in_top_1pct": 0.2026,
+  "precision_in_top_1pct": 0.1131,
+  "base_fraud_rate": 0.0056,
+  "lift_vs_random_review": 20.3
+}
