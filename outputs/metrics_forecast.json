@@ -1,0 +1,27 @@
+{
+  "target": "transactions per hour",
+  "window": "days 5-16 (stable period)",
+  "train_hours": 192,
+  "test_hours": 72,
+  "avg_hourly_txns_in_test": 16703.4,
+  "baseline_same_hour_yesterday": {
+    "mae": 1798.0,
+    "mae_pct_of_avg": 10.8,
+    "r2": 0.947
+  },
+  "baseline_hour_of_day_average": {
+    "mae": 1386.1,
+    "mae_pct_of_avg": 8.3,
+    "r2": 0.972
+  },
+  "linear_regression": {
+    "mae": 1402.8,
+    "mae_pct_of_avg": 8.4,
+    "r2": 0.971
+  },
+  "random_forest": {
+    "mae": 1753.4,
+    "mae_pct_of_avg": 10.5,
+    "r2": 0.959
+  }
+}
