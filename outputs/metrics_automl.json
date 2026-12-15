@@ -1,0 +1,9 @@
+{
+  "automl_best_model": "lgbm",
+  "automl_pr_auc": 1.0,
+  "automl_precision": 1.0,
+  "automl_recall": 0.9972,
+  "handbuilt_rf_pr_auc": 1.0,
+  "handbuilt_rf_precision": 0.9978,
+  "handbuilt_rf_recall": 0.9996
+}
