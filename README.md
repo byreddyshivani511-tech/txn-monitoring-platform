@@ -5,7 +5,9 @@ Finding fraud in 6.3 million simulated mobile-money transactions, from raw data 
 **Live app:** https://txn-monitoring-platform.streamlit.app/
 **Dashboard:** https://datastudio.google.com/s/ipJYIRy82bg
 
-*Built by Shivani Byreddy (https://www.linkedin.com/in/byreddy-shivani). Python, SQL, DuckDB, scikit-learn, R, Streamlit.*
+=======
+*Built by Shivani Byreddy. Python, SQL, DuckDB, scikit-learn, R, Streamlit.*
+>>>>>>> 0e553a7 (Add detailed README)
 
 ---
 
